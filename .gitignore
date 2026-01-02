@@ -1,0 +1,16 @@
+# build output
+build/
+out/
+
+# cmake deps
+**/_deps/
+
+# logs
+*.log
+
+# OS files
+.DS_Store
+
+# IDE/project files
+.vscode/
+.idea/
