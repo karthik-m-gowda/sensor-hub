@@ -14,3 +14,4 @@ out/
 # IDE/project files
 .vscode/
 .idea/
+token.txt
