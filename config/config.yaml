@@ -1,0 +1,9 @@
+device:
+  id: "bbone-01"
+
+
+sensors:
+  - type: "temp"
+    id: "temp1"
+    interval_ms: 1000
+
